@@ -32,7 +32,7 @@
 | Import | `package:magic_devtools/magic_devtools.dart`; one tool alone: `tapir.dart` or `crumbs.dart`; the preview catalog: `preview.dart` |
 | Entry points | `MagicDevtools.installPre()` and `installPost()` (the two-phase install), `MagicTapirIntegration`, `MagicCrumbsIntegration`, `MagicPerfIntegration`, `MagicPreview` |
 | Platforms | No native code of its own: it follows `magic`, `tapir` and `crumbs`. pana 0.23.13 lists Android, iOS, macOS, Windows and Linux; web drops out through `magic`'s `path_provider` import |
-| Requires | Dart >=3.13, Flutter >=3.47, `magic` ^1.0.0 |
+| Requires | Dart >=3.13, Flutter >=3.47, `magic` >=1.0.0 <3.0.0 |
 | Dependencies | `magic`, `magic_socket`, `tapir`, `crumbs`, `wind_kit`, `material_ui` |
 | License | MIT |
 

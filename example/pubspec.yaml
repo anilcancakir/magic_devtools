@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   crumbs: ^1.0.0
-  magic: ^1.0.0
+  magic: ">=1.0.0 <3.0.0"
   magic_devtools:
     path: ../
   tapir: ^1.0.0

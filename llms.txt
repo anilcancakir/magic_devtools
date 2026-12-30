@@ -41,7 +41,7 @@ Future<void> main() async {
 
 ## Platforms
 
-- No native code of its own: the package follows `magic`, `tapir` and `crumbs`. pana 0.23.13 lists Android, iOS, macOS, Windows and Linux; web drops out through `magic`'s `path_provider` import (`magic/src/cache/drivers/file_store_io.dart`).
+- No native code of its own: the package follows `magic`, `tapir` and `crumbs`. pana 0.23.20 lists Android, iOS, macOS, Windows and Linux; web drops out because `crumbs` reaches `dart:io` (`crumbs/src/crumbs_file_sink.dart`).
 - The tools are live in debug and profile builds; a release build drops every `!kReleaseMode` branch and what it reaches.
 - `--dart-define=CRUMBS_DISABLE=true` makes crumbs' `registerWatcher` and `registerHttpAdapter` no-ops, so none of the Magic units attaches.
 

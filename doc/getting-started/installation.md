@@ -56,7 +56,7 @@ Future<void> main() async {
 |:------------|:------|
 | Dart | `>=3.13.0` |
 | Flutter | `>=3.47.0` |
-| `magic` | `^1.0.0` |
+| `magic` | `>=1.0.0 <3.0.0` |
 | `tapir`, `crumbs` | `^1.0.0`, resolved through `magic_devtools` |
 | Also pulled in | `magic_socket`, `wind_kit`, `material_ui` |
 
